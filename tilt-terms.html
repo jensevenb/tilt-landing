@@ -9,9 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    html { color-scheme: dark; background: #000; color: #fff; font-family: Inter, system-ui, sans-serif }
+    main { margin: auto; max-width: 48rem; padding: 2rem 1.5rem }
+  </style>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = {
+    if (window.tailwind) tailwind.config = {
       theme: {
         extend: {
           colors: {
@@ -49,11 +53,11 @@
   <!-- Navigation -->
   <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-xl border-b border-white/5">
     <div class="container mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="tilt-landing.html" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="text-2xl">🎬</span>
         <span class="text-xl font-bold">Tilt</span>
       </a>
-      <a href="tilt-landing.html" class="text-sm text-gray-400 hover:text-white transition">← Back to Home</a>
+      <a href="/" class="text-sm text-gray-400 hover:text-white transition">← Back to Home</a>
     </div>
   </nav>
 

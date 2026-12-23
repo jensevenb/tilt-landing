@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Delete Your Account – Tilt</title>
+  <meta name="description" content="How to delete your Tilt account and data, in the app or by request." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    html { color-scheme: dark; background: #000; color: #fff; font-family: Inter, system-ui, sans-serif }
+    main { margin: auto; max-width: 48rem; padding: 2rem 1.5rem }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            tilt: {
+              orange: '#FF9500',
+              orangeLight: '#FFB340',
+              dark: '#000000',
+              card: '#141414',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    .gradient-text {
+      background: linear-gradient(135deg, #FF9500 0%, #FFD60A 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .prose-tilt h2 { color: #fff; font-size: 1.35rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 0.75rem; }
+    .prose-tilt p  { color: #9ca3af; line-height: 1.8; margin-bottom: 1rem; }
+    .prose-tilt ul { color: #9ca3af; line-height: 1.8; margin-bottom: 1rem; padding-left: 1.5rem; list-style: disc; }
+    .prose-tilt ol { color: #9ca3af; line-height: 1.8; margin-bottom: 1rem; padding-left: 1.5rem; list-style: decimal; }
+    .prose-tilt a  { color: #FF9500; text-decoration: underline; }
+    .prose-tilt a:hover { color: #FFB340; }
+    .card { background: #141414; border: 1px solid rgba(255,255,255,0.06); border-radius: 1rem; padding: 1.5rem; }
+  </style>
+</head>
+
+<body class="bg-black text-white min-h-screen font-sans antialiased">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-xl border-b border-white/5">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2">
+        <span class="text-2xl">🎬</span>
+        <span class="text-xl font-bold">Tilt</span>
+      </a>
+      <a href="/" class="text-sm text-gray-400 hover:text-white transition">← Back to Home</a>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <main class="container mx-auto px-6 max-w-3xl pt-32 pb-24">
+    <h1 class="text-4xl md:text-5xl font-black mb-2">Delete Your <span class="gradient-text">Account</span></h1>
+    <p class="text-gray-500 text-sm mb-10">Tilt Movie</p>
+
+    <div class="prose-tilt">
+
+      <p>
+        You can delete your Tilt account and its data yourself, from inside the app. You do not need
+        to contact us and you do not need to reinstall the app. If you can no longer sign in, use the
+        email instructions below instead.
+      </p>
+
+      <h2>Option 1 — Delete it in the app</h2>
+      <div class="card">
+        <ol style="margin-bottom:0">
+          <li>Open Tilt and sign in.</li>
+          <li>Go to <strong style="color:#fff">Profile → Settings</strong>.</li>
+          <li>Scroll to <strong style="color:#fff">Danger Zone</strong> and tap
+              <strong style="color:#fff">Delete Account</strong>.</li>
+          <li>Enter your password to confirm it is you.</li>
+          <li>Confirm. Deletion starts immediately and you are signed out.</li>
+        </ol>
+      </div>
+
+      <h2>Option 2 — Request deletion by email</h2>
+      <p>
+        If you have lost access to your account, email
+        <a href="mailto:hello@tiltapp.com?subject=Account%20deletion%20request">hello@tiltapp.com</a>
+        with the subject <strong style="color:#fff">Account deletion request</strong>, from the email
+        address registered on the account, and include your Tilt username.
+      </p>
+      <p>
+        We verify that the request comes from the account holder before acting on it, and we complete
+        verified requests within 30 days.
+      </p>
+
+      <h2>What gets deleted</h2>
+      <ul>
+        <li>Your login (email address and password credential).</li>
+        <li>Your profile: username, display name, bio and avatar.</li>
+        <li>Your rankings, watchlist, stats, streaks and activity history.</li>
+        <li>Your followers and following connections, in both directions.</li>
+        <li>Movies you shared, and movies shared with you.</li>
+        <li>Friend battles you took part in.</li>
+        <li>Messages you sent.</li>
+        <li>Your blocked-accounts list and your private account record, including your push
+            notification token.</li>
+        <li>App data stored locally on your device is cleared at the same time.</li>
+      </ul>
+
+      <h2>What is kept, and why</h2>
+      <ul>
+        <li><strong style="color:#fff">Moderation reports.</strong> Reports filed by you or about you
+            are kept, so that deleting an account cannot erase a safety record. They contain the
+            reported content and the account IDs involved.</li>
+        <li><strong style="color:#fff">The other person's messages.</strong> In a conversation, the
+            other participant's own messages are theirs and stay in their copy of the thread. Your
+            name and picture are replaced with "Deleted account" so you are no longer identifiable
+            in it.</li>
+        <li><strong style="color:#fff">Backups.</strong> Encrypted infrastructure backups held by our
+            hosting provider may contain residual copies until they are rotated out on their normal
+            schedule. They are not reachable from the app and are never used to restore a deleted
+            account.</li>
+        <li><strong style="color:#fff">Records we are legally required to keep</strong>, for as long
+            as the law requires.</li>
+      </ul>
+
+      <h2>This cannot be undone</h2>
+      <p>
+        Deletion is permanent. There is no grace period and no way to recover a deleted account,
+        its rankings or its history. If you want to keep your rankings, take screenshots before you
+        delete. Signing up again later with the same email address creates a new, empty account.
+      </p>
+
+      <h2>Questions</h2>
+      <p>
+        <a href="mailto:hello@tiltapp.com?subject=Account%20deletion%20question">hello@tiltapp.com</a>
+        · See also our <a href="/tilt-privacy.html">Privacy Policy</a> and
+        <a href="/tilt-terms.html">Terms of Service</a>.
+      </p>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-white/5">
+    <div class="container mx-auto px-6 text-center text-sm text-gray-500">
+      &copy; 2025 Tilt. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Movie Battle Invitation – Tilt</title>
+  <meta name="description" content="Choose a film in each pair and compare your favorites with a friend in Tilt Movie.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin:0; min-height:100vh; min-height:100svh; display:grid; place-items:center; padding:24px; color:#fff; background:radial-gradient(ellipse at top,#2a1c0a,black 65%); font:1rem/1.55 system-ui,sans-serif; text-align:center }
+    main { max-width:25rem }
+    a { color:#ffac43; text-underline-offset:4px }
+    h1 { font-size:clamp(2rem,8vw,2.7rem); letter-spacing:-.045em; line-height:1.08; margin:1rem auto }
+    p { color:#ccc; margin:1rem 0 2rem }
+    .brand { font-size:1.35rem; font-weight:800; text-decoration:none }
+    #open { background:#ff9f0a; color:#111; font-weight:700; padding:1rem; border-radius:1rem; text-decoration:none; margin-bottom:1.5rem }
+    #open:not([hidden]) { display:block }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="/">Tilt Movie</a>
+    <h1>Movie battle invitation</h1>
+    <p id="instructions">Open the full link your friend sent to join the battle. If part of the link is missing, ask them to share it again.</p>
+    <a hidden id="open">Open in Tilt</a>
+    <noscript><p>Enable JavaScript to open this invitation.</p></noscript>
+    <a href="/#support">Get help with Tilt</a>
+  </main>
+  <script>
+    // Keep the invite code in the URL fragment and out of hosting request logs.
+    const code = location.hash.slice(1);
+    if (/^[A-Za-z0-9_-]{1,64}$/.test(code)) {
+      const openButton = document.getElementById('open');
+      openButton.href = 'tilt://battle/' + code;
+      openButton.hidden = false;
+      document.getElementById('instructions').textContent =
+        'Pick a favorite from each pair of movies and compare your choices with your friend. Open the link on a phone or tablet with Tilt installed.';
+    }
+  </script>
+</body>
+</html>
