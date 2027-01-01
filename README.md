@@ -4,7 +4,7 @@ Tinder-style movie battles. Swipe to build your personal leaderboard, defend str
 
 ## Live Demo
 Check out the landing page:  
-www.tilt.movie
+https://tiltmovie.com/
 
   
 ![Alt text](./screenshot)
